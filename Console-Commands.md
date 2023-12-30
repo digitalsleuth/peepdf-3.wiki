@@ -1,4 +1,4 @@
-Console Commands
+**Console commands**
 
 There are a lot of commands that can be used in the interactive console of peepdf. They are listed below:
 
@@ -10,6 +10,7 @@ Showing information
     errors
     hash
     info
+    json
     metadata
     object
     objects
@@ -22,6 +23,7 @@ Showing information
     stream
     streams
     tree
+    xml
 ```
 
 ```
@@ -83,8 +85,8 @@ Console
     reset
 ```
 
-
 ## bytes
+
 ```
 Usage: bytes offset num_bytes [file]
 
@@ -116,12 +118,12 @@ Changes in version 1:
 	Modified objects: [27, 29, 31]
 ```
 ## clear
+
 ```
 Usage: clear
 
 Clears the screen
 ```
-
 ## create
 
 ```
@@ -598,6 +600,13 @@ PPDF> js_vars obj_size
 
 844 
 ```
+## json
+
+```
+Usage: json
+
+Shows the info for the currently loaded file in JSON format
+```
 ## log
 
 ```
@@ -735,6 +744,7 @@ PPDF> object 1 0
   >>
 ```
 ## objects
+
 ```
 Usage: objects [version]
 
@@ -751,6 +761,7 @@ Version 1: Objects (7): [5, 7, 36, 44, 45, 46, 47]
 
 ```
 ## ocr
+
 ```
 Usage: ocr [$output_filename]
 Extract text from the PDF, optional output to file.
@@ -769,7 +780,6 @@ PPDF> ocr PDF_Content.txt
 [+] The content has been written to PDF_Content.txt.
 
 ```
-
 ## offsets
 
 ```
@@ -801,7 +811,6 @@ Version 1:
 00080489	00080508	00000020	Object 44 
 
 ```
-
 ## open
 
 ```
@@ -1145,6 +1154,7 @@ PPDF> stream 1
 << /Type /Action /S /JavaScript /JS 5 0 R >>
 ```
 ## streams
+
 ```
 Usage: streams [version]
 
@@ -1243,6 +1253,13 @@ Engine	Engine Version	Engine Update	Result
 ----------------------------------------------------------
 Avast	18.4.3895.0	20190611	PDF:UrlMal-inf [Trj]
 AVG	18.4.3895.0	20190611	PDF:UrlMal-inf [Trj]
+```
+## xml
+
+```
+Usage: xml
+
+Shows the info for the currently loaded file in XML format
 ```
 ## xor
 
