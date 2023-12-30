@@ -1,4 +1,4 @@
-## Console Commands
+Console Commands
 
 There are a lot of commands that can be used in the interactive console of peepdf. They are listed below:
 
