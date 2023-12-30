@@ -44,12 +44,8 @@ All of them accept parameters to ignore errors and continue with the analysis an
 
 ```
     -f: ignores errors and continues with the analysis of the document. It's useful to analyze malicious documents, or when documents contain errors in one or more spots which would prevent normal analysis.
-
-    -l: does not search for the endobj tag during the parsing process, so it can be useful when the analysed document is malformed.
-    Also, there are three more parameters:
-
+    -l: does not search for the endobj tag during the parsing process, so it can be useful when the analyzed document is malformed.
     -g: avoids colorized output.
-    -c: checks the hash of the PDF file on VirusTotal - can be used with -k/ --key to provide the API key at the console instead of setting it manually or in the interactive console.
     -m: avoids performing any automatic Javascript analysis. This can be helpful when the analysis does not end due to a endless loop in the Javascript code.
 ```
 Before executing peepdf it is recommended to check for an update of the PDF Vulnerability List, just in case there are new vulnerabilities reported. See the next section to know how to do it.
