@@ -1,4 +1,4 @@
-## Installation
+Installation
 
 You can install via three methods:  
 - From PyPI via pip - `python3 -m pip install peepdf-3`
